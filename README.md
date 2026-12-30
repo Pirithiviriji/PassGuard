@@ -29,7 +29,7 @@ common password patterns.
 
 Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Pirithiviriji/PassGuard
 
 Navigate into the project:
 
@@ -63,4 +63,4 @@ passwords and does not check actual data breaches.
 
 ## Author
 
-Your Name
+PIRITHIVIRIJI R
