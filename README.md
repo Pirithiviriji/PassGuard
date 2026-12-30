@@ -1,56 +1,66 @@
 
 # PassGuard - Password Strength Checker
 
-## About the Project
+## About
 
-PassGuard is a beginner-friendly Python command-line
-application that checks password strength and provides
-suggestions to improve password security.
+PassGuard is a Python-based cybersecurity project
+that evaluates password strength and identifies
+common password patterns.
 
 ## Features
 
-- Checks password length.
-- Detects lowercase letters.
-- Detects uppercase letters.
-- Detects numbers.
-- Detects special characters.
-- Calculates password strength.
-- Provides improvement suggestions.
-- Uses getpass to hide password input.
-- Does not save or print passwords.
+- Password length validation
+- Uppercase and lowercase detection
+- Number and special character detection
+- Password entropy estimation
+- Common password detection
+- Keyboard sequence detection
+- Repeated character detection
+- Year pattern detection
+- Automated testing using pytest
 
-## Technologies Used
+## Technologies
 
-- Python 3
-- VS Code
-- Git and GitHub
+- Python
+- Regular Expressions
+- Pytest
 
-## How to Run
+## Installation
 
-1. Clone this repository.
-2. Open the project folder.
-3. Run the following command:
+Clone the repository:
 
-   python passguard.py
+git clone YOUR_GITHUB_REPOSITORY_URL
 
-## Password Strength Levels
+Navigate into the project:
 
-- Weak: Score 0-3
-- Medium: Score 4-5
-- Strong: Score 6-7
+cd PassGuard
 
-## Ethical and Legal Note
+Install dependencies:
 
-This project is designed for local password-strength
-evaluation only.
+pip install -r requirements.txt
 
-Scanning, testing or attacking systems that you do not
-own or have explicit written permission to test may be
-illegal.
+## Run the Project
 
-Never use this project to test other people's passwords.
-Never share or store real passwords.
+python passguard.py
+
+## Run Tests
+
+pytest -v
+
+## Password Ratings
+
+| Score | Rating |
+|-------|--------|
+| 0-3   | Weak   |
+| 4-5   | Medium |
+| 6-7   | Strong |
+
+## Security Note
+
+PassGuard performs local password strength
+estimation. It does not store or transmit
+passwords and does not check actual data breaches.
 
 ## Author
 
-PIRITHIVIRIJI R
+Your Name
